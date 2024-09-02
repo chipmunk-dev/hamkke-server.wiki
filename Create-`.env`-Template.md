@@ -1,3 +1,4 @@
+```.env
 NODE_ENV=development
 ALLOWED_ORIGINS=http://localhost:3000
 PROTOCOL=http
@@ -18,3 +19,4 @@ SALT_ROUNDS=10
 
 GOOGLE_CLIENT_ID=
 GOOGLE_SECRET=
+```
